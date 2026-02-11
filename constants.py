@@ -1,0 +1,58 @@
+"""
+游戏常量配置文件
+
+包含所有游戏尺寸、颜色、位置、时间间隔等常量定义
+"""
+
+# 屏幕尺寸常量
+SCREEN_WIDTH = 1024
+SCREEN_HEIGHT = 768
+SCREEN_MIN_WIDTH = 800
+SCREEN_MIN_HEIGHT = 600
+
+# 颜色常量
+COLOR_BACKGROUND = (255, 250, 240)  # FloralWhite
+COLOR_GROUND_LINE = (93, 64, 55)    # 深咖啡色
+COLOR_TEXT_BORDER = (93, 64, 55)    # 深咖啡色
+
+# 位置常量
+GROUND_Y = 450
+BUBU_START_X = 400
+BUBU_START_Y = 450
+
+# UI布局常量
+RIGHT_HUD_WIDTH = 80
+TOP_HUD_HEIGHT = 100
+BOTTOM_NAV_HEIGHT = 100
+
+STAT_BAR_WIDTH = 40
+STAT_BAR_HEIGHT = 200
+STAT_BAR_SPACING = 150
+
+# 状态条颜色
+COLOR_HUNGER = (0, 255, 0)    # 绿色
+COLOR_MOOD = (255, 0, 0)      # 红色
+COLOR_CLEAN = (0, 0, 255)    # 蓝色
+
+# 按钮布局
+BOTTOM_NAV_BUTTONS = 6
+BUTTON_WIDTH = 100
+BUTTON_HEIGHT = 60
+BUTTON_SPACING = 20
+
+# 时间常量
+STAT_DECAY_INTERVAL = 600    # 10分钟 = 600秒
+ENERGY_RECOVERY_INTERVAL = 60  # 1分钟 = 60秒
+
+# 帧率控制
+TARGET_FPS = 60
+
+# 游戏状态范围
+STAT_MIN = 0
+STAT_MAX = 100
+STAT_DEFAULT = 100
+
+# 文件名
+SAVE_FILE = "savegame.json"
+BACKUP_FILE_1 = "savegame_backup1.json"
+BACKUP_FILE_2 = "savegame_backup2.json"
