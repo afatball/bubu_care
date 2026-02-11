@@ -351,9 +351,10 @@
 
 **THEN** 系统 SHALL 执行备份轮转：
 
-1. 将`savegame.json`重命名为`savegame_backup2.json`
-2. 将`savegame_backup1.json`重命名为`savegame_backup2.json`  
-3. 将当前数据保存到`savegame.json`
+1. 删除`savegame_backup2.json`（如果存在）
+2. 将`savegame_backup1.json`重命名为`savegame_backup2.json`（如果存在）
+3. 将`savegame.json`重命名为`savegame_backup1.json`
+4. 将当前数据保存到`savegame.json`
 
 ### 7.4 保存错误处理
 
