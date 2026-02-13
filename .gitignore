@@ -155,9 +155,12 @@ Thumbs.db
 assets/generated/
 assets/temp/
 
-# Build artifacts
-*.exe
-*.app
-*.dmg
-*.deb
-*.rpm
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
